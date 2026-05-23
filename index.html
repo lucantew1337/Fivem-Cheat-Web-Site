@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exodus | Premium FiveM Private Cheat</title>
+    <meta name="description" content="Discover Exodus, the most advanced private FiveM cheat. Featuring Aimbot, Visuals, and more. Experience gaming at its peak.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-flare" id="cursor-flare"></div>
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Exodus<span>;</span></a>
+            <nav class="nav-links">
+                <a href="#home">HOME</a>
+                <a href="#products">PRODUCTS</a>
+                <a href="#discord">DISCORD</a>
+                <a href="#status">STATUS</a>
+                <div class="status-indicator">
+                    <div class="status-dot"></div>
+                    UNDETECTED
+                </div>
+            </nav>
+            <div class="nav-auth">
+                <a href="#" class="btn-login">LOG IN</a>
+                <button class="nav-toggle" aria-label="Toggle menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-bg-glow"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        Private FiveM Experience
+                    </div>
+                    <h1>Exodus<span>;</span></h1>
+                    
+                    <div class="hero-visual">
+                        <div class="ui-module aimbot-module">
+                            <div class="module-header">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                                <span>Aimbot</span>
+                            </div>
+                            <div class="module-body">
+                                <label>Selection <span>Closest</span></label>
+                                <select><option>Closest Target</option></select>
+                                <label>Smoothing <span>85%</span></label>
+                                <div class="slider"><div class="slider-fill" style="width: 85%"></div></div>
+                                <div class="toggle-row">
+                                    <span>FOV Circle</span>
+                                    <div class="toggle active"></div>
+                                </div>
+                                <div class="toggle-row">
+                                    <span>Visible Check</span>
+                                    <div class="toggle"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="character-container" id="character-visual">
+                            <span class="char-distance">48.5m</span>
+                            <div class="health-bar-container" id="health-overlay">
+                                <div class="health-bar-fill"></div>
+                            </div>
+                            <img src="fivem_character.png" alt="FiveM Character" class="hero-character">
+                            <div class="char-box" id="box-overlay"></div>
+                        </div>
+
+                        <div class="ui-module visuals-module">
+                            <div class="module-header">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                                <span>Visuals</span>
+                            </div>
+                            <div class="module-body">
+                                <label>Style</label>
+                                <div class="tab-group" id="style-tabs">
+                                    <div data-style="2d">2D</div>
+                                    <div class="active" data-style="3d">3D</div>
+                                    <div data-style="corner">Corner</div>
+                                </div>
+                                <label>Color <span>#00f2ff</span></label>
+                                <div class="color-picker">
+                                    <div class="color-preview" id="color-trigger" style="background: var(--accent-primary);"></div>
+                                    <span>Primary ESP</span>
+                                </div>
+                                <div class="toggle-row">
+                                    <span>Player ESP</span>
+                                    <div class="toggle active" id="toggle-box"></div>
+                                </div>
+                                <div class="toggle-row">
+                                    <span>Health Bar</span>
+                                    <div class="toggle active" id="toggle-health"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <h4>Precision Aimbot</h4>
+                        <p>Advanced algorithmic targeting with customizable smoothing, FOV limits, and bone selection for perfect precision.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        </div>
+                        <h4>Advanced Visuals</h4>
+                        <p>Fully customizable ESP including 3D Boxes, Snaplines, and detailed player information for complete awareness.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h4>Miscs Suite</h4>
+                        <p>A comprehensive collection of miscellaneous tools like No Recoil, Faster Reload, and Movement optimizations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <div class="container">
+                <h2 class="section-title">Our Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-header">
+                            <h3>Exodus Lite</h3>
+                            <div class="price">$15<span>/mo</span></div>
+                        </div>
+                        <ul class="features">
+                            <li>Basic Aimbot</li>
+                            <li>2D Player ESP</li>
+                            <li>No Recoil</li>
+                            <li>Weekly Updates</li>
+                        </ul>
+                        <a href="#" class="btn-buy">Purchase Now</a>
+                    </div>
+                    <div class="product-card featured">
+                        <div class="product-header">
+                            <h3>Exodus Private</h3>
+                            <div class="price">$45<span>/mo</span></div>
+                        </div>
+                        <ul class="features">
+                            <li>Advanced Aimbot</li>
+                            <li>3D/Corner ESP</li>
+                            <li>Full Miscs Suite</li>
+                            <li>HWID Spoofer</li>
+                            <li>Priority Support</li>
+                        </ul>
+                        <a href="#" class="btn-buy">Purchase Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Exodus Software. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <div class="feedback-toast" id="feedback-toast">
+        <img src="" class="toast-avatar" id="toast-avatar" alt="">
+        <div class="toast-content">
+            <span class="toast-user">@User</span>
+            <p class="toast-text">Just purchased Exodus!</p>
+        </div>
+    </div>
+</body>
+</html>
